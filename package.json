@@ -1,0 +1,27 @@
+{
+  "name": "rocket01-sqlagent",
+  "version": "1.0.0",
+  "description": "rocket-nodejs-01-SQL-Terminal-Agent",
+  "main": "index.js",
+  "scripts": {
+    "": ""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BrunoHPO/rocket-nodejs-01-SQL-Terminal-Agent.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/BrunoHPO/rocket-nodejs-01-SQL-Terminal-Agent/issues"
+  },
+  "homepage": "https://github.com/BrunoHPO/rocket-nodejs-01-SQL-Terminal-Agent#readme",
+  "dependencies": {
+    "@ai-sdk/openai": "1.3.0",
+    "@faker-js/faker": "9.0.0",
+    "ai": "4.3.0",
+    "zod": "3.25.0"
+  }
+}
