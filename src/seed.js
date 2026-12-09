@@ -1,8 +1,7 @@
 import { createWriteStream, statSync } from "node:fs"
 import { faker } from "@faker-js/faker"
+import { LOG_FILE, LOG_INTERVAL } from "./vars.js"
 
-const LOG_FILE = "access.log"
-const LOG_INTERVAL = 1 * 1000
 const maxRecords = Number(process.argv[2] || Infinity)
 
 if (
@@ -28,13 +27,13 @@ function generateUser() {
     job_area: faker.person.jobArea(),
     company: faker.company.name(),
     job_title: faker.person.jobTitle(),
-    id: faker.string.uuid(),
   }
 }
 
 function generateLogEntry(user){
   return {
     ...user,
+    id: faker.string.uuid(),
     timestamp: faker.date.recent().toISOString(),
   }
 }
