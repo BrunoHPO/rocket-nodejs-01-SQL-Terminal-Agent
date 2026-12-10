@@ -8,7 +8,9 @@
     "ingest": "node src/ingest.js",
     "env:setup": "cp .env.example .env.local",
     "start" : "node --env-file=.env.local ./src/index.js",
-    "dev" : "node --watch --env-file=.env.local ./src/index.js"
+    "dev" : "node --watch --env-file=.env.local ./src/index.js",
+    "test" : "node --experimental-test-module-mocks --test ./src/*.spec.js",
+    "test:w" : "node --experimental-test-module-mocks --watch --test ./src/*.spec.js"
   },
   "repository": {
     "type": "git",
